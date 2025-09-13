@@ -1,0 +1,134 @@
+2025-07-21 23:07:55,252 - root - INFO - Using device: cuda
+2025-07-21 23:08:24,306 - root - INFO - n_users:           6041
+2025-07-21 23:08:24,315 - root - INFO - n_items:           3344
+2025-07-21 23:08:24,315 - root - INFO - n_entities:        21759
+2025-07-21 23:08:24,315 - root - INFO - n_users_entities:  27800
+2025-07-21 23:08:24,315 - root - INFO - n_relations:       20
+2025-07-21 23:08:24,315 - root - INFO - n_h_list:          1195868
+2025-07-21 23:08:24,315 - root - INFO - n_t_list:          1195868
+2025-07-21 23:08:24,315 - root - INFO - n_r_list:          1195868
+2025-07-21 23:08:24,315 - root - INFO - n_cf_train:        532582
+2025-07-21 23:08:24,315 - root - INFO - n_cf_test:         6035
+2025-07-21 23:08:24,315 - root - INFO - n_kg_train:        1195868
+2025-07-21 23:08:27,882 - root - INFO - KGAT(
+  (entity_user_embed): Embedding(27800, 64)
+  (relation_embed): Embedding(20, 64)
+  (aggregator_layers): ModuleList(
+    (0): Aggregator(
+      (message_dropout): Dropout(p=0.1, inplace=False)
+      (activation): LeakyReLU(negative_slope=0.01)
+      (linear1): Linear(in_features=64, out_features=64, bias=True)
+      (linear2): Linear(in_features=64, out_features=64, bias=True)
+    )
+    (1): Aggregator(
+      (message_dropout): Dropout(p=0.1, inplace=False)
+      (activation): LeakyReLU(negative_slope=0.01)
+      (linear1): Linear(in_features=64, out_features=32, bias=True)
+      (linear2): Linear(in_features=64, out_features=32, bias=True)
+    )
+    (2): Aggregator(
+      (message_dropout): Dropout(p=0.1, inplace=False)
+      (activation): LeakyReLU(negative_slope=0.01)
+      (linear1): Linear(in_features=32, out_features=16, bias=True)
+      (linear2): Linear(in_features=32, out_features=16, bias=True)
+    )
+  )
+)
+2025-07-21 23:08:29,282 - root - INFO - CF Training: Epoch 0001 Iter 0001 / 0521 | Time 1.4s | Iter Loss 0.6928 | Iter Mean Loss 0.6928
+2025-07-21 23:08:29,582 - root - INFO - CF Training: Epoch 0001 Iter 0002 / 0521 | Time 0.3s | Iter Loss 0.7075 | Iter Mean Loss 0.7002
+2025-07-21 23:08:29,867 - root - INFO - CF Training: Epoch 0001 Iter 0003 / 0521 | Time 0.3s | Iter Loss 0.7010 | Iter Mean Loss 0.7004
+2025-07-21 23:08:30,149 - root - INFO - CF Training: Epoch 0001 Iter 0004 / 0521 | Time 0.3s | Iter Loss 0.6990 | Iter Mean Loss 0.7001
+2025-07-21 23:08:30,483 - root - INFO - CF Training: Epoch 0001 Iter 0005 / 0521 | Time 0.3s | Iter Loss 0.6964 | Iter Mean Loss 0.6993
+2025-07-21 23:08:30,818 - root - INFO - CF Training: Epoch 0001 Iter 0006 / 0521 | Time 0.3s | Iter Loss 0.6974 | Iter Mean Loss 0.6990
+2025-07-21 23:08:31,130 - root - INFO - CF Training: Epoch 0001 Iter 0007 / 0521 | Time 0.3s | Iter Loss 0.6957 | Iter Mean Loss 0.6985
+2025-07-21 23:08:31,424 - root - INFO - CF Training: Epoch 0001 Iter 0008 / 0521 | Time 0.3s | Iter Loss 0.7042 | Iter Mean Loss 0.6993
+2025-07-21 23:08:31,720 - root - INFO - CF Training: Epoch 0001 Iter 0009 / 0521 | Time 0.3s | Iter Loss 0.6959 | Iter Mean Loss 0.6989
+2025-07-21 23:08:32,033 - root - INFO - CF Training: Epoch 0001 Iter 0010 / 0521 | Time 0.3s | Iter Loss 0.6977 | Iter Mean Loss 0.6988
+2025-07-21 23:08:32,329 - root - INFO - CF Training: Epoch 0001 Iter 0011 / 0521 | Time 0.3s | Iter Loss 0.6981 | Iter Mean Loss 0.6987
+2025-07-21 23:08:32,662 - root - INFO - CF Training: Epoch 0001 Iter 0012 / 0521 | Time 0.3s | Iter Loss 0.7003 | Iter Mean Loss 0.6988
+2025-07-21 23:08:32,988 - root - INFO - CF Training: Epoch 0001 Iter 0013 / 0521 | Time 0.3s | Iter Loss 0.6936 | Iter Mean Loss 0.6984
+2025-07-21 23:08:33,312 - root - INFO - CF Training: Epoch 0001 Iter 0014 / 0521 | Time 0.3s | Iter Loss 0.6913 | Iter Mean Loss 0.6979
+2025-07-21 23:08:33,662 - root - INFO - CF Training: Epoch 0001 Iter 0015 / 0521 | Time 0.4s | Iter Loss 0.6901 | Iter Mean Loss 0.6974
+2025-07-21 23:08:34,001 - root - INFO - CF Training: Epoch 0001 Iter 0016 / 0521 | Time 0.3s | Iter Loss 0.6944 | Iter Mean Loss 0.6972
+2025-07-21 23:08:34,334 - root - INFO - CF Training: Epoch 0001 Iter 0017 / 0521 | Time 0.3s | Iter Loss 0.6883 | Iter Mean Loss 0.6967
+2025-07-21 23:08:34,610 - root - INFO - CF Training: Epoch 0001 Iter 0018 / 0521 | Time 0.3s | Iter Loss 0.6899 | Iter Mean Loss 0.6963
+2025-07-21 23:08:34,957 - root - INFO - CF Training: Epoch 0001 Iter 0019 / 0521 | Time 0.3s | Iter Loss 0.6955 | Iter Mean Loss 0.6963
+2025-07-21 23:08:35,241 - root - INFO - CF Training: Epoch 0001 Iter 0020 / 0521 | Time 0.3s | Iter Loss 0.6927 | Iter Mean Loss 0.6961
+2025-07-21 23:08:35,584 - root - INFO - CF Training: Epoch 0001 Iter 0021 / 0521 | Time 0.3s | Iter Loss 0.6928 | Iter Mean Loss 0.6959
+2025-07-21 23:08:35,900 - root - INFO - CF Training: Epoch 0001 Iter 0022 / 0521 | Time 0.3s | Iter Loss 0.6965 | Iter Mean Loss 0.6960
+2025-07-21 23:08:36,212 - root - INFO - CF Training: Epoch 0001 Iter 0023 / 0521 | Time 0.3s | Iter Loss 0.6900 | Iter Mean Loss 0.6957
+2025-07-21 23:08:36,538 - root - INFO - CF Training: Epoch 0001 Iter 0024 / 0521 | Time 0.3s | Iter Loss 0.6923 | Iter Mean Loss 0.6956
+2025-07-21 23:08:36,906 - root - INFO - CF Training: Epoch 0001 Iter 0025 / 0521 | Time 0.4s | Iter Loss 0.6889 | Iter Mean Loss 0.6953
+2025-07-21 23:08:37,234 - root - INFO - CF Training: Epoch 0001 Iter 0026 / 0521 | Time 0.3s | Iter Loss 0.6926 | Iter Mean Loss 0.6952
+2025-07-21 23:08:37,646 - root - INFO - CF Training: Epoch 0001 Iter 0027 / 0521 | Time 0.4s | Iter Loss 0.6870 | Iter Mean Loss 0.6949
+2025-07-21 23:08:38,024 - root - INFO - CF Training: Epoch 0001 Iter 0028 / 0521 | Time 0.4s | Iter Loss 0.6880 | Iter Mean Loss 0.6946
+2025-07-21 23:08:38,389 - root - INFO - CF Training: Epoch 0001 Iter 0029 / 0521 | Time 0.4s | Iter Loss 0.6872 | Iter Mean Loss 0.6944
+2025-07-21 23:08:38,767 - root - INFO - CF Training: Epoch 0001 Iter 0030 / 0521 | Time 0.4s | Iter Loss 0.6854 | Iter Mean Loss 0.6941
+2025-07-21 23:08:39,206 - root - INFO - CF Training: Epoch 0001 Iter 0031 / 0521 | Time 0.4s | Iter Loss 0.6932 | Iter Mean Loss 0.6941
+2025-07-21 23:08:39,674 - root - INFO - CF Training: Epoch 0001 Iter 0032 / 0521 | Time 0.5s | Iter Loss 0.6762 | Iter Mean Loss 0.6935
+2025-07-21 23:08:40,115 - root - INFO - CF Training: Epoch 0001 Iter 0033 / 0521 | Time 0.4s | Iter Loss 0.6840 | Iter Mean Loss 0.6932
+2025-07-21 23:08:40,530 - root - INFO - CF Training: Epoch 0001 Iter 0034 / 0521 | Time 0.4s | Iter Loss 0.6853 | Iter Mean Loss 0.6930
+2025-07-21 23:08:41,239 - root - INFO - CF Training: Epoch 0001 Iter 0035 / 0521 | Time 0.7s | Iter Loss 0.6865 | Iter Mean Loss 0.6928
+2025-07-21 23:08:41,832 - root - INFO - CF Training: Epoch 0001 Iter 0036 / 0521 | Time 0.6s | Iter Loss 0.6884 | Iter Mean Loss 0.6927
+2025-07-21 23:08:42,490 - root - INFO - CF Training: Epoch 0001 Iter 0037 / 0521 | Time 0.7s | Iter Loss 0.6817 | Iter Mean Loss 0.6924
+2025-07-21 23:08:42,966 - root - INFO - CF Training: Epoch 0001 Iter 0038 / 0521 | Time 0.5s | Iter Loss 0.6812 | Iter Mean Loss 0.6921
+2025-07-21 23:08:43,463 - root - INFO - CF Training: Epoch 0001 Iter 0039 / 0521 | Time 0.5s | Iter Loss 0.6774 | Iter Mean Loss 0.6917
+2025-07-21 23:08:43,902 - root - INFO - CF Training: Epoch 0001 Iter 0040 / 0521 | Time 0.4s | Iter Loss 0.6776 | Iter Mean Loss 0.6914
+2025-07-21 23:08:44,364 - root - INFO - CF Training: Epoch 0001 Iter 0041 / 0521 | Time 0.5s | Iter Loss 0.6744 | Iter Mean Loss 0.6909
+2025-07-21 23:08:44,849 - root - INFO - CF Training: Epoch 0001 Iter 0042 / 0521 | Time 0.5s | Iter Loss 0.6808 | Iter Mean Loss 0.6907
+2025-07-21 23:08:45,312 - root - INFO - CF Training: Epoch 0001 Iter 0043 / 0521 | Time 0.5s | Iter Loss 0.6720 | Iter Mean Loss 0.6903
+2025-07-21 23:08:45,744 - root - INFO - CF Training: Epoch 0001 Iter 0044 / 0521 | Time 0.4s | Iter Loss 0.6764 | Iter Mean Loss 0.6899
+2025-07-21 23:08:46,186 - root - INFO - CF Training: Epoch 0001 Iter 0045 / 0521 | Time 0.4s | Iter Loss 0.6759 | Iter Mean Loss 0.6896
+2025-07-21 23:08:46,653 - root - INFO - CF Training: Epoch 0001 Iter 0046 / 0521 | Time 0.5s | Iter Loss 0.6660 | Iter Mean Loss 0.6891
+2025-07-21 23:08:47,124 - root - INFO - CF Training: Epoch 0001 Iter 0047 / 0521 | Time 0.5s | Iter Loss 0.6743 | Iter Mean Loss 0.6888
+2025-07-21 23:08:47,548 - root - INFO - CF Training: Epoch 0001 Iter 0048 / 0521 | Time 0.4s | Iter Loss 0.6755 | Iter Mean Loss 0.6885
+2025-07-21 23:08:48,007 - root - INFO - CF Training: Epoch 0001 Iter 0049 / 0521 | Time 0.5s | Iter Loss 0.6730 | Iter Mean Loss 0.6882
+2025-07-21 23:08:48,442 - root - INFO - CF Training: Epoch 0001 Iter 0050 / 0521 | Time 0.4s | Iter Loss 0.6658 | Iter Mean Loss 0.6878
+2025-07-21 23:08:48,909 - root - INFO - CF Training: Epoch 0001 Iter 0051 / 0521 | Time 0.5s | Iter Loss 0.6654 | Iter Mean Loss 0.6873
+2025-07-21 23:08:49,323 - root - INFO - CF Training: Epoch 0001 Iter 0052 / 0521 | Time 0.4s | Iter Loss 0.6572 | Iter Mean Loss 0.6867
+2025-07-21 23:08:49,820 - root - INFO - CF Training: Epoch 0001 Iter 0053 / 0521 | Time 0.5s | Iter Loss 0.6677 | Iter Mean Loss 0.6864
+2025-07-21 23:08:50,513 - root - INFO - CF Training: Epoch 0001 Iter 0054 / 0521 | Time 0.7s | Iter Loss 0.6568 | Iter Mean Loss 0.6858
+2025-07-21 23:08:50,975 - root - INFO - CF Training: Epoch 0001 Iter 0055 / 0521 | Time 0.5s | Iter Loss 0.6647 | Iter Mean Loss 0.6855
+2025-07-21 23:08:51,442 - root - INFO - CF Training: Epoch 0001 Iter 0056 / 0521 | Time 0.5s | Iter Loss 0.6577 | Iter Mean Loss 0.6850
+2025-07-21 23:08:51,844 - root - INFO - CF Training: Epoch 0001 Iter 0057 / 0521 | Time 0.4s | Iter Loss 0.6492 | Iter Mean Loss 0.6843
+2025-07-21 23:08:52,307 - root - INFO - CF Training: Epoch 0001 Iter 0058 / 0521 | Time 0.5s | Iter Loss 0.6530 | Iter Mean Loss 0.6838
+2025-07-21 23:08:52,735 - root - INFO - CF Training: Epoch 0001 Iter 0059 / 0521 | Time 0.4s | Iter Loss 0.6478 | Iter Mean Loss 0.6832
+2025-07-21 23:08:53,182 - root - INFO - CF Training: Epoch 0001 Iter 0060 / 0521 | Time 0.4s | Iter Loss 0.6428 | Iter Mean Loss 0.6825
+2025-07-21 23:08:53,610 - root - INFO - CF Training: Epoch 0001 Iter 0061 / 0521 | Time 0.4s | Iter Loss 0.6465 | Iter Mean Loss 0.6819
+2025-07-21 23:08:54,039 - root - INFO - CF Training: Epoch 0001 Iter 0062 / 0521 | Time 0.4s | Iter Loss 0.6397 | Iter Mean Loss 0.6812
+2025-07-21 23:08:54,451 - root - INFO - CF Training: Epoch 0001 Iter 0063 / 0521 | Time 0.4s | Iter Loss 0.6417 | Iter Mean Loss 0.6806
+2025-07-21 23:08:54,907 - root - INFO - CF Training: Epoch 0001 Iter 0064 / 0521 | Time 0.5s | Iter Loss 0.6402 | Iter Mean Loss 0.6800
+2025-07-21 23:08:55,337 - root - INFO - CF Training: Epoch 0001 Iter 0065 / 0521 | Time 0.4s | Iter Loss 0.6317 | Iter Mean Loss 0.6792
+2025-07-21 23:08:55,824 - root - INFO - CF Training: Epoch 0001 Iter 0066 / 0521 | Time 0.5s | Iter Loss 0.6379 | Iter Mean Loss 0.6786
+2025-07-21 23:08:56,274 - root - INFO - CF Training: Epoch 0001 Iter 0067 / 0521 | Time 0.4s | Iter Loss 0.6333 | Iter Mean Loss 0.6779
+2025-07-21 23:08:56,730 - root - INFO - CF Training: Epoch 0001 Iter 0068 / 0521 | Time 0.5s | Iter Loss 0.6294 | Iter Mean Loss 0.6772
+2025-07-21 23:08:57,141 - root - INFO - CF Training: Epoch 0001 Iter 0069 / 0521 | Time 0.4s | Iter Loss 0.6225 | Iter Mean Loss 0.6764
+2025-07-21 23:08:57,613 - root - INFO - CF Training: Epoch 0001 Iter 0070 / 0521 | Time 0.5s | Iter Loss 0.6215 | Iter Mean Loss 0.6756
+2025-07-21 23:08:58,074 - root - INFO - CF Training: Epoch 0001 Iter 0071 / 0521 | Time 0.5s | Iter Loss 0.6173 | Iter Mean Loss 0.6748
+2025-07-21 23:08:58,541 - root - INFO - CF Training: Epoch 0001 Iter 0072 / 0521 | Time 0.5s | Iter Loss 0.6103 | Iter Mean Loss 0.6739
+2025-07-21 23:08:58,991 - root - INFO - CF Training: Epoch 0001 Iter 0073 / 0521 | Time 0.5s | Iter Loss 0.6073 | Iter Mean Loss 0.6730
+2025-07-21 23:08:59,455 - root - INFO - CF Training: Epoch 0001 Iter 0074 / 0521 | Time 0.5s | Iter Loss 0.6120 | Iter Mean Loss 0.6722
+2025-07-21 23:08:59,857 - root - INFO - CF Training: Epoch 0001 Iter 0075 / 0521 | Time 0.4s | Iter Loss 0.6056 | Iter Mean Loss 0.6713
+2025-07-21 23:09:00,283 - root - INFO - CF Training: Epoch 0001 Iter 0076 / 0521 | Time 0.4s | Iter Loss 0.6025 | Iter Mean Loss 0.6704
+2025-07-21 23:09:00,708 - root - INFO - CF Training: Epoch 0001 Iter 0077 / 0521 | Time 0.4s | Iter Loss 0.5921 | Iter Mean Loss 0.6694
+2025-07-21 23:09:01,158 - root - INFO - CF Training: Epoch 0001 Iter 0078 / 0521 | Time 0.4s | Iter Loss 0.5939 | Iter Mean Loss 0.6684
+2025-07-21 23:09:01,591 - root - INFO - CF Training: Epoch 0001 Iter 0079 / 0521 | Time 0.4s | Iter Loss 0.5809 | Iter Mean Loss 0.6673
+2025-07-21 23:09:02,024 - root - INFO - CF Training: Epoch 0001 Iter 0080 / 0521 | Time 0.4s | Iter Loss 0.5866 | Iter Mean Loss 0.6663
+2025-07-21 23:09:02,432 - root - INFO - CF Training: Epoch 0001 Iter 0081 / 0521 | Time 0.4s | Iter Loss 0.5747 | Iter Mean Loss 0.6652
+2025-07-21 23:09:02,841 - root - INFO - CF Training: Epoch 0001 Iter 0082 / 0521 | Time 0.4s | Iter Loss 0.5668 | Iter Mean Loss 0.6640
+2025-07-21 23:09:03,274 - root - INFO - CF Training: Epoch 0001 Iter 0083 / 0521 | Time 0.4s | Iter Loss 0.5677 | Iter Mean Loss 0.6628
+2025-07-21 23:09:03,724 - root - INFO - CF Training: Epoch 0001 Iter 0084 / 0521 | Time 0.5s | Iter Loss 0.5638 | Iter Mean Loss 0.6616
+2025-07-21 23:09:04,124 - root - INFO - CF Training: Epoch 0001 Iter 0085 / 0521 | Time 0.4s | Iter Loss 0.5579 | Iter Mean Loss 0.6604
+2025-07-21 23:09:04,575 - root - INFO - CF Training: Epoch 0001 Iter 0086 / 0521 | Time 0.5s | Iter Loss 0.5609 | Iter Mean Loss 0.6592
+2025-07-21 23:09:05,013 - root - INFO - CF Training: Epoch 0001 Iter 0087 / 0521 | Time 0.4s | Iter Loss 0.5482 | Iter Mean Loss 0.6580
+2025-07-21 23:09:05,482 - root - INFO - CF Training: Epoch 0001 Iter 0088 / 0521 | Time 0.5s | Iter Loss 0.5502 | Iter Mean Loss 0.6567
+2025-07-21 23:09:05,940 - root - INFO - CF Training: Epoch 0001 Iter 0089 / 0521 | Time 0.5s | Iter Loss 0.5481 | Iter Mean Loss 0.6555
+2025-07-21 23:09:06,364 - root - INFO - CF Training: Epoch 0001 Iter 0090 / 0521 | Time 0.4s | Iter Loss 0.5384 | Iter Mean Loss 0.6542
+2025-07-21 23:09:06,791 - root - INFO - CF Training: Epoch 0001 Iter 0091 / 0521 | Time 0.4s | Iter Loss 0.5411 | Iter Mean Loss 0.6530
+2025-07-21 23:09:07,236 - root - INFO - CF Training: Epoch 0001 Iter 0092 / 0521 | Time 0.4s | Iter Loss 0.5278 | Iter Mean Loss 0.6516
+2025-07-21 23:09:07,706 - root - INFO - CF Training: Epoch 0001 Iter 0093 / 0521 | Time 0.5s | Iter Loss 0.5368 | Iter Mean Loss 0.6504
+2025-07-21 23:09:08,149 - root - INFO - CF Training: Epoch 0001 Iter 0094 / 0521 | Time 0.4s | Iter Loss 0.5176 | Iter Mean Loss 0.6490
+2025-07-21 23:09:08,615 - root - INFO - CF Training: Epoch 0001 Iter 0095 / 0521 | Time 0.5s | Iter Loss 0.5157 | Iter Mean Loss 0.6476
+2025-07-21 23:09:09,042 - root - INFO - CF Training: Epoch 0001 Iter 0096 / 0521 | Time 0.4s | Iter Loss 0.5126 | Iter Mean Loss 0.6462
+2025-07-21 23:09:09,516 - root - INFO - CF Training: Epoch 0001 Iter 0097 / 0521 | Time 0.5s | Iter Loss 0.5163 | Iter Mean Loss 0.6448
+2025-07-21 23:09:09,954 - root - INFO - CF Training: Epoch 0001 Iter 0098 / 0521 | Time 0.4s | Iter Loss 0.5014 | Iter Mean Loss 0.6434

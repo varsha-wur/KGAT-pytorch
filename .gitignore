@@ -1,0 +1,20 @@
+.idea/*
+datasets/.DS_Store
+.DS_Store
+datasets/yelp2018/kg_final.txt
+datasets/amazon-book/kg_final.txt
+*.npy
+datasets/yelp2018/_rel_entity_freq
+datasets/yelp2018/_rel_ecount
+*.pyc
+__pycache__
+trained_model/
+
+# Exclude specific files as requested
+commands.txt
+redundant_files/
+rs-elsa.code-workspace
+
+# Exclude virtual environment
+kgat-env-37/
+
